@@ -1,0 +1,10 @@
+
+Invoice No: INV-2026-001
+Customer: Rahul Sharma
+Date: 22-12-2026
+
+Laptop - Quantity: 1, Price: 50000
+Mouse - Quantity: 2, Price: 500
+
+GST: 9180
+Total: 60180

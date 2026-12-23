@@ -1,0 +1,6 @@
+Name: Amit Patil
+Email: amit@example.com
+Phone: 9876543210
+Skills: Python, SQL, HTML, CSS
+Education: BSc Information Technology
+Experience: Python Developer Intern

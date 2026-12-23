@@ -1,0 +1,30 @@
+
+# Python virtual environment
+venv/
+env/
+
+# Environment variables and API keys
+.env
+.env.*
+
+# Allow the example environment file
+!.env.example
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Generated extraction results
+invoice_output.json
+resume_output.json
+
+# IDE files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
